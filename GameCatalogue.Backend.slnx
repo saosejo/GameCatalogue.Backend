@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="GameCatalogue.Application/GameCatalogue.Application.csproj" />
+  <Project Path="GameCatalogue.Backend/GameCatalogue.API.csproj" />
+  <Project Path="GameCatalogue.Domain/GameCatalogue.Domain.csproj" />
+  <Project Path="GameCatalogue.Infrastructure/GameCatalogue.Infrastructure.csproj" />
+  <Project Path="GameCatalogue.Tests/GameCatalogue.Tests.csproj" Id="673b0b47-71ac-4bd0-a5e9-b30522115abb" />
+</Solution>
